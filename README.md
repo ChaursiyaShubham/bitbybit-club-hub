@@ -10,12 +10,4 @@ Live Ops Console (Registration Ledger & Platform Directory): Real-time table of 
 Incident Response Playbook: Step-by-step recovery flows for real event failures (Registration Form Down, Meeting Link Failure, Venue Wi-Fi Drop, Submission Portal Error).
 Event Feedback & Sentiment Hub: Working star-rating form that updates average rating, distribution bars, and live feedback feed immediately.
 Dark / Light Theme & Mobile Responsive: Works offline or hosted anywhere with zero build step.
-Run Locally
 
-Open index.html in any browser, or run:
-
-bash
-python -m http.server 8090
-Deploy in 1 Minute
-
-Upload bitbybit-club-hub.zip directly to AWS Amplify Hosting (or push to GitHub and enable GitHub Pages / Vercel).
